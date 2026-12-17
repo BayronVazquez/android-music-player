@@ -1,16 +1,30 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources>
-    <style name="Theme.MusicPlayer" parent="Theme.Material3.DayNight.NoActionBar">
-        <item name="colorPrimary">@color/violet</item>
-        <item name="colorOnPrimary">@color/white</item>
-        <item name="colorSecondary">@color/magenta</item>
-        <item name="colorOnSecondary">@color/white</item>
-        <item name="android:colorBackground">@color/bg_light</item>
-        <item name="colorOnBackground">@color/indigo_night</item>
-        <item name="colorSurface">@color/white</item>
-        <item name="colorOnSurface">@color/indigo_night</item>
-        <item name="android:statusBarColor">@color/bg_light</item>
-        <item name="android:navigationBarColor">@color/bg_light</item>
-        <item name="android:windowLightStatusBar">true</item>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.MusicPlayer" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/coral</item>
+        <item name="colorOnPrimary">@color/on_coral</item>
+        <item name="colorPrimaryContainer">@color/coral_container</item>
+        <item name="colorOnPrimaryContainer">@color/on_coral_container</item>
+
+        <item name="colorSecondary">@color/teal</item>
+        <item name="colorOnSecondary">@color/on_teal</item>
+
+        <item name="android:colorBackground">@color/bg</item>
+        <item name="colorOnBackground">@color/text</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnSurface">@color/text</item>
+        <item name="colorSurfaceVariant">@color/surface_variant</item>
+        <item name="colorOnSurfaceVariant">@color/text_secondary</item>
+        <item name="colorOutline">@color/outline</item>
+
+        <!-- Barras del sistema -->
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:enforceNavigationBarContrast" tools:targetApi="29">false</item>
+
+        <!-- Ripple y tipografía -->
+        <item name="colorControlHighlight">@color/ripple</item>
+        <item name="textAppearanceTitleMedium">@style/TextAppearance.MusicPlayer.SongTitle</item>
     </style>
 </resources>
