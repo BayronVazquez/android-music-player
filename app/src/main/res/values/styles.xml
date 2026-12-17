@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Widget.MusicPlayer.PlayButton" parent="Widget.Material3.Button.IconButton.Filled">
+        <item name="android:layout_width">72dp</item>
+        <item name="android:layout_height">72dp</item>
+        <item name="iconSize">36dp</item>
+    </style>
+    <style name="Widget.MusicPlayer.SongCard" parent="Widget.Material3.CardView.Filled">
+        <item name="cardCornerRadius">16dp</item>
+    </style>
+    <style name="TextAppearance.MusicPlayer.SongTitle" parent="TextAppearance.Material3.TitleMedium">
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="TextAppearance.MusicPlayer.Artist" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:alpha">0.7</item>
+    </style>
+</resources>
