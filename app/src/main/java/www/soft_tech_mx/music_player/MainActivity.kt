@@ -87,7 +87,7 @@ class SongAdapter(
         h.cover.setImageURI(null) // evita parpadeos al reciclar vistas
         h.cover.setImageURI(artUri)
         if (h.cover.drawable == null) {
-            h.cover.setImageResource(R.drawable.ic_cover_placeholder)
+            h.cover.setImageResource(R.drawable.ic_music_note)
         }
 
         return view
@@ -231,8 +231,8 @@ class MainActivity : AppCompatActivity() {
         player.addListener(object : Player.Listener {
             override fun onIsPlayingChanged(isPlaying: Boolean) {
                 btnPlay.setIconResource(
-                    if (isPlaying) android.R.drawable.ic_media_pause
-                    else android.R.drawable.ic_media_play
+                    if (isPlaying) R.drawable.ic_pause
+                    else R.drawable.ic_play
                 )
             }
 

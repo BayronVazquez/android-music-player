@@ -46,14 +46,14 @@ class SongAdapter(context: Context, songs: List<Song>) :
 
     private fun loadCover(image: ImageView, song: Song) {
         image.tag = song.uri
-        image.setImageResource(android.R.drawable.ic_media_play)
+        image.setImageResource(R.drawable.ic_music_note)
 
         if (Build.VERSION.SDK_INT < 29) {
             val art = ContentUris.withAppendedId(
                 Uri.parse("content://media/external/audio/albumart"), song.albumId
             )
             image.setImageURI(art)
-            if (image.drawable == null) image.setImageResource(android.R.drawable.ic_media_play)
+            if (image.drawable == null) image.setImageResource(R.drawable.ic_music_note)
             return
         }
 

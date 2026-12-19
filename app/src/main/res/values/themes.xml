@@ -9,11 +9,6 @@
         <item name="colorSecondary">@color/teal</item>
         <item name="colorOnSecondary">@color/on_teal</item>
 
-        <item name="android:colorBackground">@color/bg</item>
-        <item name="colorOnBackground">@color/text</item>
-        <item name="colorSurface">@color/surface</item>
-        <item name="colorOnSurface">@color/text</item>
-        <item name="colorSurfaceVariant">@color/surface_variant</item>
         <item name="colorOnSurfaceVariant">@color/text_secondary</item>
         <item name="colorOutline">@color/outline</item>
 
@@ -24,6 +19,11 @@
         <item name="android:enforceNavigationBarContrast" tools:targetApi="29">false</item>
 
         <!-- Ripple y tipografía -->
+        <item name="android:colorBackground">@color/bg</item>
+        <item name="colorOnBackground">@color/text</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnSurface">@color/text</item>
+        <item name="colorSurfaceVariant">@color/surface_variant</item>
         <item name="colorControlHighlight">@color/ripple</item>
         <item name="textAppearanceTitleMedium">@style/TextAppearance.MusicPlayer.SongTitle</item>
     </style>
