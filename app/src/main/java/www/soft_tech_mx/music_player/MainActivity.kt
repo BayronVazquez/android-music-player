@@ -251,6 +251,22 @@ class MainActivity : AppCompatActivity() {
         val collection = MediaStore.Audio.Media.EXTERNAL_CONTENT_URI
         val items = mutableListOf<MediaItem>()
 
+        val selection: String
+        val selectionArgs: Array<String>
+
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
+            // Android 10+: RELATIVE_PATH (ej. "Music/Rock/")
+            selection = "${MediaStore.Audio.Media.IS_MUSIC} != 0 AND " +
+                    "${MediaStore.Audio.Media.RELATIVE_PATH} LIKE ?"
+            selectionArgs = arrayOf("Music/%")
+        } else {
+            // Android 9 o menor: ruta completa del archivo
+            @Suppress("DEPRECATION")
+            selection = "${MediaStore.Audio.Media.IS_MUSIC} != 0 AND " +
+                    "${MediaStore.Audio.Media.DATA} LIKE ?"
+            selectionArgs = arrayOf("%/Music/%")
+        }
+
         contentResolver.query(
             collection,
             arrayOf(
@@ -260,8 +276,8 @@ class MainActivity : AppCompatActivity() {
                 MediaStore.Audio.Media.DURATION,
                 MediaStore.Audio.Media.ALBUM_ID
             ),
-            "${MediaStore.Audio.Media.IS_MUSIC} != 0",
-            null,
+            selection,
+            selectionArgs,
             "${MediaStore.Audio.Media.TITLE} ASC"
         )?.use { cursor ->
             while (cursor.moveToNext()) {
