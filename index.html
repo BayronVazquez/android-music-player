@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Music Player: tu música, sin vueltas</title>
+        <meta name="description" content="Reproductor de música ligero para Android. Toca la música de tu carpeta Music, sin cuentas, sin anuncios y sin internet.">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="./assets/css/main.css">
+    </head>
+
+    <body>
+
+        <header class="site-header">
+            <a class="brand" href="#inicio">Music Player</a>
+            <a class="btn btn-small" href="#descargar">Descargar</a>
+        </header>
+
+        <main id="inicio">
+
+            <!-- HERO -->
+            <section class="hero">
+                <div class="hero-text">
+                    <h1>Tu música, sin vueltas.</h1>
+                    <p class="lead">Un reproductor ligero que toca la música que ya tienes en tu teléfono. Sin cuentas, sin anuncios y sin internet.</p>
+                    <div class="hero-actions">
+                        <!-- TODO: reemplaza "#" por el enlace de tu app en Google Play -->
+                        <a class="btn" href="#" id="playLink">Conseguir en Google Play</a>
+                        <a class="link" href="#caracteristicas">Ver qué hace</a>
+                    </div>
+                </div>
+
+                <!-- Maqueta interactiva del reproductor -->
+                <div class="phone" aria-label="Demostración del reproductor">
+                    <div class="screen">
+                        <h2 class="screen-title">Tu música</h2>
+                        <ul class="songs" id="songList"></ul>
+
+                        <div class="player">
+                            <p class="now" id="nowTitle">Selecciona una canción</p>
+                            <div class="bar"><span id="barFill"></span></div>
+                            <div class="times"><span id="tCurrent">0:00</span><span id="tTotal">0:00</span></div>
+                            <div class="controls">
+                                <button class="ctl" id="btnPrev" aria-label="Anterior">
+                                    <svg viewBox="0 0 24 24">
+                                        <path d="M6 6h2v12H6zM9.5 12l8.5 6V6z" />
+                                    </svg>
+                                </button>
+                                <button class="ctl main" id="btnPlay" aria-label="Reproducir o pausar">
+                                    <svg viewBox="0 0 24 24" id="icoPlay">
+                                        <path d="M8 5v14l11-7z" />
+                                    </svg>
+                                    <svg viewBox="0 0 24 24" id="icoPause" hidden>
+                                        <path d="M6 19h4V5H6v14zM14 5v14h4V5h-4z" />
+                                    </svg>
+                                </button>
+                                <button class="ctl" id="btnNext" aria-label="Siguiente">
+                                    <svg viewBox="0 0 24 24">
+                                        <path d="M6 18l8.5-6L6 6v12zM16 6v12h2V6h-2z" />
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- CARACTERISTICAS -->
+            <section class="features" id="caracteristicas">
+                <h2>Hace una cosa y la hace bien</h2>
+                <dl>
+                    <div>
+                        <dt>Solo tu carpeta Music</dt>
+                        <dd>Lista únicamente lo que guardaste en Music. Sin audios de WhatsApp ni notas de voz mezclados.</dd>
+                    </div>
+                    <div>
+                        <dt>Portadas, artista y duración</dt>
+                        <dd>Cada canción muestra su carátula y sus datos, y resalta la que está sonando.</dd>
+                    </div>
+                    <div>
+                        <dt>Control completo</dt>
+                        <dd>Barra de progreso para adelantar o retroceder, y botones de anterior, pausa y siguiente.</dd>
+                    </div>
+                    <div>
+                        <dt>Privada por diseño</dt>
+                        <dd>Funciona sin conexión y no envía tus datos a ningún lado. <a href="privacy.html">Lee la política de privacidad</a>.</dd>
+                    </div>
+                </dl>
+            </section>
+
+            <!-- DESCARGA -->
+            <section class="download" id="descargar">
+                <h2>Ponle música a tu día</h2>
+                <p>Descárgala gratis desde Google Play.</p>
+                <a class="btn" href="#" id="playLink2">Conseguir en Google Play</a>
+            </section>
+
+        </main>
+
+        <footer class="site-footer">
+            <p>&copy; <span id="year">2026</span> Soft Tech MX</p>
+            <nav>
+                <a href="privacy.html">Privacidad</a>
+                <!-- TODO: cambia por tu correo -->
+                <a href="mailto:support@soft.tech.mx">Contacto</a>
+            </nav>
+        </footer>
+
+        <script src="assets/js/main.js"></script>
+    </body>
+
+</html>
